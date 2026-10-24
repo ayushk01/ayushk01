@@ -1,17 +1,17 @@
 ### Hi, I'm Ayush 👋
 
-I build and operate healthcare software at scale.
+**Software Development Engineer II (Tech Lead) · Healthtech.** 5+ years building software, 3+ full-time.
 
-For ~4 years I've built a multi-tenant, white-label **EHR / healthcare-SaaS** end-to-end — as one of the principal contributors to the core platform (roughly a quarter of the codebase) and the lead of the team that ships it. It runs at real scale: **2,000+ active clinics, thousands of doctors, and hundreds of thousands of patients across 100+ specialties**, processing tens of thousands of appointments a month — on one shared multi-tenant database, plus a white-label layer of dozens of custom-branded deployments.
+I build a multi-tenant, white-label **EHR / healthcare SaaS** used by **2,000+ clinics and hospitals**, with hundreds of thousands of patients across 100+ specialties and dozens of white-label deployments. I'm the #1 all-time contributor to the core EHR frontend, one of the principal contributors to the core platform, and the tech lead of the team that ships it.
 
-- 🏥 **Multi-tenant EHR** — per-tenant isolation, per-org modules + branding
-- 🔌 **FHIR R4 / HL7** interoperability for a national digital-health programme
-- 🎙️ **Clinical AI & speech** — an AI medical scribe, speech-model fine-tuning, speech-to-text
-- 📱 **React Native** clinician + patient apps live on the App Store & Play Store (Hermes, Fastlane, OTA)
-- 🛠️ **Tech lead** — engineering-estate consolidation, deployment pipeline, cloud cost-optimization, a major React Native version migration
+- 🏥 **Multi-tenant EHR**: per-organisation modules and branding
+- 🔌 **FHIR R4 / HL7 / ABDM** interoperability
+- 🎙️ **Clinical AI & speech**: an AI medical scribe live with a pilot group of clinicians; led the team's speech-model (Whisper) fine-tuning
+- 📱 **React Native** clinician and patient apps on the App Store and Play Store
+- 🛠️ **Tech lead**: set up automatic deployment on every merge across the platform, consolidated repos into one GitHub organisation, AWS cost-optimisation, a major React Native upgrade
 
 **Stack:** TypeScript · Python · React · React Native · Node/Express · MySQL · Redis · Socket.io · AWS
 
-🔭 **Open to senior engineering roles — remote or in office.**
+🔭 **Based in India. Open to senior roles in Bengaluru, Hyderabad, Pune, Gurugram or remote.**
 
-🔗 [Portfolio & case studies](https://ayushk01.github.io) · ✉️ ayushkashyaptx@gmail.com
+🔗 [Portfolio & case studies](https://ayushk01.github.io) · [LinkedIn](https://www.linkedin.com/in/ayushk01) · [X](https://x.com/ayushhhkk2) · ✉️ ayushkashyaptx@gmail.com
