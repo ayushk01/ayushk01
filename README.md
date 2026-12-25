@@ -1,17 +1,21 @@
 ### Hi, I'm Ayush 👋
 
-**Software Development Engineer II (Tech Lead) · Healthtech.** 5+ years building software, 3+ full-time.
+**I build healthcare software and measure where AI gets it wrong.**
+Software Development Engineer II (Tech Lead) · 5+ years building software, 3+ full-time.
 
-I build a multi-tenant, white-label **EHR / healthcare SaaS** used by **2,000+ clinics and hospitals**, with hundreds of thousands of patients across 100+ specialties and dozens of white-label deployments. I'm the #1 all-time contributor to the core EHR frontend, one of the principal contributors to the core platform, and the tech lead of the team that ships it.
+**Start here: [fhir-notecheck](https://github.com/ayushk01/fhir-notecheck)**. It plants known errors in clinical notes, then counts how many a checker catches and how often it raises a false alarm. 290 synthetic notes, and every number can be reproduced without an API key.
 
-- 🏥 **Multi-tenant EHR**: per-organisation modules and branding
-- 🔌 **FHIR R4 / HL7 / ABDM** interoperability
-- 🎙️ **Clinical AI & speech**: an AI medical scribe live with a pilot group of clinicians; led the team's speech-model (Whisper) fine-tuning
-- 📱 **React Native** clinician and patient apps on the App Store and Play Store
-- 🛠️ **Tech lead**: set up automatic deployment on every merge across the platform, consolidated repos into one GitHub organisation, AWS cost-optimisation, a major React Native upgrade
+At work I lead a small engineering team on a healthcare records platform used by **2,000+ clinics and hospitals**:
 
-**Stack:** TypeScript · Python · React · React Native · Node/Express · MySQL · Redis · Socket.io · AWS
+- 🏥 **Web app and backend**: React and Node.js. I'm the #1 all-time contributor to the core frontend
+- 📱 **React Native apps** for patients and clinicians, on the App Store and Play Store
+- 🔌 **FHIR R4 / ABDM**: health data exchange with India's national digital health programme
+- 🛠️ **Releases**: automatic deployment on every merge, with a health check and rollback
 
-🔭 **Based in India. Open to senior roles in Bengaluru, Hyderabad, Pune, Gurugram or remote.**
+✍️ Every Monday I write [Field Notes](https://ayushk01.github.io/notes): short, plain explainers about building software people rely on.
 
-🔗 [Portfolio & case studies](https://ayushk01.github.io) · [LinkedIn](https://www.linkedin.com/in/ayushk01) · [X](https://x.com/ayushhhkk2) · ✉️ ayushkashyaptx@gmail.com
+**Stack:** Node.js · React · React Native · TypeScript · JavaScript · Python · MySQL · Redis · Socket.io · AWS
+
+🔭 **Based in India. Open to software, full-stack, backend and AI application roles: remote, anywhere in India, or abroad.**
+
+🔗 [Portfolio](https://ayushk01.github.io) · [LinkedIn](https://www.linkedin.com/in/ayushk01) · [X](https://x.com/ayushhhkk2) · ✉️ ayushkashyaptx@gmail.com
